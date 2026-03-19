@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #ffb6c1;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.hidden {
+    display: none;
+}
+
+h2, h1 {
+    color: white;
+}
+
+.gif {
+    width: 200px;
+    height: auto;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    background: hotpink;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: deeppink;
+}
+
+#countdown {
+    font-size: 120px;
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.letter-page {
+    background: url('https://www.transparenttextures.com/patterns/old-mathematics.png'), #fdf6e3;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.10);
+    max-width: 800px;
+    margin: 60px auto 0 auto;
+    padding: 40px 30px 30px 30px;
+    text-align: left;
+    border: 2.5px solid #e0c097;
+    position: relative;
+    font-family: 'Dancing Script', cursive, 'Pacifico', 'Indie Flower', Arial, sans-serif;
+    background-size: 300px 300px;
+    background-repeat: repeat;
+}
+
+.letter-content {
+    font-size: 1.2em;
+    color: #a0522d;
+    line-height: 2.0;
+    font-family: 'Dancing Script', cursive, 'Pacifico', 'Indie Flower', Arial, sans-serif;
+    text-shadow: 0.5px 0.5px 1px rgba(0,0,0,0.1);
+    transform: rotate(-0.2deg);
+}
+
+.cursive {
+    font-family: 'Dancing Script', cursive, 'Pacifico', 'Indie Flower', Arial, sans-serif;
+    font-size: 1.5em;
+    color: #a0522d;
+    letter-spacing: 1.2px;
+    text-shadow: 0.5px 0.5px 1px rgba(0,0,0,0.1);
+    transform: rotate(-0.1deg);
+}
+
+.cute-symbol {
+    font-size: 1.2em;
+    vertical-align: middle;
+    margin: 0 2px;
+}
+
+#cuteMusic {
+    display: none;
+}
